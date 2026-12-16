@@ -1,0 +1,11 @@
+# Prodotti dello script di distribuzione
+build/
+dist/
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
