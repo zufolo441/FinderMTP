@@ -44,6 +44,9 @@ per importare le foto: dall'avviso scegli **Libera il telefono e riprova** e Fin
 - Doppio clic su un file: lo apre con l'app predefinita. Spazio: Anteprima rapida.
 - Pannello Informazioni (⌘I) con date, dimensioni e spazio libero della memoria.
 - Più finestre (⌘N), ognuna con un telefono diverso.
+- Icona nella barra di stato: grigia senza telefoni, verde con telefoni collegati, gialla se un telefono
+  richiede attenzione (bloccato, in uso da un'altra app), rossa in caso di errore. Il menu elenca i telefoni
+  collegati: un clic apre quello scelto. L'app resta attiva nella barra di stato anche senza finestre aperte.
 - Interfaccia in italiano e inglese: la lingua segue le impostazioni di sistema.
 
 ## Scorciatoie

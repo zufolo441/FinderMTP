@@ -5,6 +5,7 @@ import QuickLook
 struct BrowserWindow: View {
     @StateObject private var model = BrowserModel()
     @EnvironmentObject private var monitor: DeviceMonitor
+    @Environment(\.openWindow) private var openWindow
 
     var body: some View {
         NavigationSplitView {
@@ -40,14 +41,22 @@ struct BrowserWindow: View {
         }
         .quickLookPreview($model.quickLookURL)
         .modifier(BrowserAlerts(model: model))
+        .background(WindowReader { model.window = $0 })
         .onAppear {
-            model.autoConnect(monitor.devices)
+            WindowRegistry.shared.register(model)
+            WindowOpener.shared.action = openWindow
+            if let requested = WindowOpener.shared.takePending() {
+                model.connect(requested)
+            } else {
+                model.autoConnect(monitor.devices)
+            }
         }
         .onChange(of: monitor.devices) {
             model.autoConnect(monitor.devices)
         }
         .onDisappear {
             model.disconnect()
+            WindowRegistry.shared.unregister(model)
         }
     }
 }

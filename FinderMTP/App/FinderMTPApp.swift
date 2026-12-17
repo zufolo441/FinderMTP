@@ -2,6 +2,7 @@ import SwiftUI
 
 @main
 struct FinderMTPApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var monitor = DeviceMonitor.shared
 
     init() {

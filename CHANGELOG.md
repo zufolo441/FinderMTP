@@ -1,6 +1,14 @@
 # ChangeLog
 
-### 0.1.0 (16/12/2026) - Versione iniziale
+### 0.20.2 (16/12/2026) - Icona nella barra di stato
+- Icona colorata nella barra di stato: grigia senza telefoni, verde con telefoni collegati,
+  gialla se un telefono richiede attenzione (bloccato, in uso da un'altra app, in apertura), rossa in caso di errore
+- Menu con l'elenco dei telefoni collegati e il loro stato: un clic apre il telefono
+  (nella finestra che lo mostra già, in una finestra libera o in una nuova)
+- L'app resta attiva nella barra di stato anche dopo aver chiuso tutte le finestre
+- Debug aggiornamento stato telefono dopo sblocco.
+- 
+### 0.10.1 (16/12/2026) - Versione iniziale
 - Browser in stile Finder per i telefoni Android collegati via USB (protocollo MTP)
 - Rilevamento automatico dei telefoni collegati e scollegati, espulsione dalla barra laterale
 - Memoria interna e scheda SD come posizioni; cartelle DCIM, Download, Pictures… tra i preferiti

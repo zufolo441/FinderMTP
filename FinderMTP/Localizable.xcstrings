@@ -1,2956 +1,3180 @@
 {
-  "sourceLanguage" : "it",
-  "strings" : {
-    "" : {
-      "shouldTranslate" : false
+  "sourceLanguage": "it",
+  "strings": {
+    "": {
+      "shouldTranslate": false
     },
-    "“%@” è già aperto in un'altra finestra" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” Is Already Open in Another Window"
+    "%@ (%@ byte)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%@ bytes)"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” è già aperto in un'altra finestra"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (%@ byte)"
           }
         }
       }
     },
-    "“%@” è in uso da un'altra app" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” Is in Use by Another App"
+    "%@ caricati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ copied"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "“%@” è in uso da un'altra app"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ caricati"
           }
         }
       }
     },
-    "%@ (%@ byte)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (%@ bytes)"
+    "%@ di %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ of %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ (%@ byte)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ di %@"
           }
         }
       }
     },
-    "%@ caricati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ copied"
+    "%@ disponibili su %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ available of %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ caricati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ disponibili su %@"
           }
         }
       }
     },
-    "%@ di %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ of %@"
+    "%@ scaricati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ copied"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ di %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ scaricati"
           }
         }
       }
     },
-    "%@ disponibili su %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ available of %@"
+    "%@, %@ disponibili": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@ available"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ disponibili su %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@ disponibili"
           }
         }
       }
     },
-    "%@ scaricati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ copied"
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld di %lld selezionati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld selected"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld di %lld selezionati"
+          }
+        }
+      }
+    },
+    "%lld elementi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld elementi"
+          }
+        }
+      }
+    },
+    "%lld elementi esistono già in questa cartella.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld items already exist in this folder."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld elementi esistono già in questa cartella."
+          }
+        }
+      }
+    },
+    "1 elemento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 item"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 elemento"
+          }
+        }
+      }
+    },
+    "Accesso negato dal dispositivo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device denied access."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accesso negato dal dispositivo."
+          }
+        }
+      }
+    },
+    "Aggiorna": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiorna"
+          }
+        }
+      }
+    },
+    "Aggiungi ai preferiti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Favorites"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi ai preferiti"
+          }
+        }
+      }
+    },
+    "Alcuni elementi non sono stati eliminati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some items were not deleted"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcuni elementi non sono stati eliminati"
+          }
+        }
+      }
+    },
+    "Annulla": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annulla"
+          }
+        }
+      }
+    },
+    "Annullato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelled"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annullato"
+          }
+        }
+      }
+    },
+    "Anteprima rapida": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quick Look"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anteprima rapida"
           }
+        }
+      }
+    },
+    "Aperto in una finestra": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in a window"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aperto in una finestra"
+          }
+        }
+      }
+    },
+    "Apertura di “%@”…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening “%@”…"
+          }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@ scaricati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apertura di “%@”…"
           }
         }
       }
     },
-    "%@, %@ disponibili" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@, %@ available"
+    "Apertura in corso…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%@, %@ disponibili"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apertura in corso…"
           }
         }
       }
     },
-    "%lld" : {
-      "shouldTranslate" : false
+    "Apri": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri"
+          }
+        }
+      }
+    },
+    "Apri “%@” in Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open “%@” in Finder MTP"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri “%@” in Finder MTP"
+          }
+        }
+      }
     },
-    "%lld di %lld selezionati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld of %lld selected"
+    "Autore:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld di %lld selezionati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autore:"
           }
         }
       }
     },
-    "%lld elementi" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld items"
+    "Avanti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Forward"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld elementi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanti"
           }
         }
       }
     },
-    "%lld elementi esistono già in questa cartella." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld items already exist in this folder."
+    "Azioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actions"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%lld elementi esistono già in questa cartella."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azioni"
           }
         }
       }
     },
-    "1 elemento" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 item"
+    "Azioni sugli elementi selezionati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actions on the selected items"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "1 elemento"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azioni sugli elementi selezionati"
           }
         }
       }
     },
-    "Accesso negato dal dispositivo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device denied access."
+    "Cambia la modalità di visualizzazione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the view mode"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Accesso negato dal dispositivo."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cambia la modalità di visualizzazione"
           }
         }
       }
     },
-    "Aggiorna" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Refresh"
+    "Capacità:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacity:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiorna"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Capacità:"
           }
         }
       }
     },
-    "Aggiungi ai preferiti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add to Favorites"
+    "Caricato – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied – %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiungi ai preferiti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricato – %@"
           }
         }
       }
     },
-    "Alcuni elementi non sono stati eliminati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Some items were not deleted"
+    "Cartella": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alcuni elementi non sono stati eliminati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartella"
           }
         }
       }
     },
-    "Annulla" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancel"
+    "Cartella corrente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annulla"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartella corrente"
           }
         }
       }
     },
-    "Annullato" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cancelled"
+    "Cartella superiore": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enclosing Folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Annullato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartella superiore"
           }
         }
       }
     },
-    "Anteprima rapida" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quick Look"
+    "Cartella vuota": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Anteprima rapida"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartella vuota"
           }
         }
       }
     },
-    "Apertura di “%@”…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Opening “%@”…"
+    "Cartelle:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folders:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apertura di “%@”…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartelle:"
           }
         }
       }
     },
-    "Apri" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Open"
+    "Cerca di nuovo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search Again"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Apri"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca di nuovo"
           }
         }
       }
     },
-    "Autore:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Author:"
+    "Cerca di nuovo i telefoni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search for Phones Again"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Autore:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca di nuovo i telefoni"
           }
         }
       }
     },
-    "Avanti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Forward"
+    "Cerca in questa cartella": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search this folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Avanti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cerca in questa cartella"
           }
         }
       }
     },
-    "Azioni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actions"
+    "Chiudi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Azioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi"
           }
         }
       }
     },
-    "Azioni sugli elementi selezionati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Actions on the selected items"
+    "Chiudi Acquisizione Immagine, Foto, Android File Transfer o altre app che usano il telefono, poi riprova.\n\nSpesso è il servizio di sistema “ptpcamerad” a occuparlo: Finder MTP può chiuderlo per te.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Image Capture, Photos, Android File Transfer or other apps that use the phone, then try again.\n\nOften the “ptpcamerad” system service is holding it: Finder MTP can quit it for you."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Azioni sugli elementi selezionati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiudi Acquisizione Immagine, Foto, Android File Transfer o altre app che usano il telefono, poi riprova.\n\nSpesso è il servizio di sistema “ptpcamerad” a occuparlo: Finder MTP può chiuderlo per te."
           }
         }
       }
     },
-    "Cambia la modalità di visualizzazione" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Change the view mode"
+    "Collega il telefono al Mac con un cavo USB.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect the phone to the Mac with a USB cable."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cambia la modalità di visualizzazione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega il telefono al Mac con un cavo USB."
           }
         }
       }
     },
-    "Capacità:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacity:"
+    "Collega il telefono e scegli “Trasferimento file”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect the phone and choose “File transfer”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Capacità:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega il telefono e scegli “Trasferimento file”"
           }
         }
       }
     },
-    "Caricato – %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copied – %@"
+    "Collega un telefono Android": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect an Android Phone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Caricato – %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega un telefono Android"
           }
         }
       }
     },
-    "Cartella" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Folder"
+    "Collegamento interrotto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection Lost"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cartella"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collegamento interrotto"
           }
         }
       }
     },
-    "Cartella corrente" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Current Folder"
+    "Collegato – clic per aprirlo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected – click to open"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cartella corrente"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collegato – clic per aprirlo"
           }
         }
       }
     },
-    "cartella senza titolo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "untitled folder"
+    "Come elenco": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "as List"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "cartella senza titolo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come elenco"
           }
         }
       }
     },
-    "Cartella superiore" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enclosing Folder"
+    "Come icone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "as Icons"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cartella superiore"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Come icone"
           }
         }
       }
     },
-    "Cartella vuota" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Empty folder"
+    "Copia file o cartelle dal Mac al telefono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy files or folders from the Mac to the phone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cartella vuota"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia file o cartelle dal Mac al telefono"
           }
         }
       }
     },
-    "Cartelle:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Folders:"
+    "Copia la selezione nella cartella Download del Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy the selection to the Mac's Downloads folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cartelle:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia la selezione nella cartella Download del Mac"
           }
         }
       }
     },
-    "Cerca di nuovo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search Again"
+    "Copia percorso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Path"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerca di nuovo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia percorso"
           }
         }
       }
     },
-    "Cerca di nuovo i telefoni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search for Phones Again"
+    "Copia qui": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Here"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerca di nuovo i telefoni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia qui"
           }
         }
       }
     },
-    "Cerca in questa cartella" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Search this folder"
+    "Copia sul Mac": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy to Mac"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Cerca in questa cartella"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia sul Mac"
           }
         }
       }
     },
-    "Chiudi" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Close"
+    "Copia sul Mac in…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy to Mac In…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chiudi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia sul Mac in…"
           }
         }
       }
     },
-    "Chiudi Acquisizione Immagine, Foto, Android File Transfer o altre app che usano il telefono, poi riprova.\n\nSpesso è il servizio di sistema “ptpcamerad” a occuparlo: Finder MTP può chiuderlo per te." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Quit Image Capture, Photos, Android File Transfer or other apps that use the phone, then try again.\n\nOften the “ptpcamerad” system service is holding it: Finder MTP can quit it for you."
+    "Copia sul telefono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy to Phone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chiudi Acquisizione Immagine, Foto, Android File Transfer o altre app che usano il telefono, poi riprova.\n\nSpesso è il servizio di sistema “ptpcamerad” a occuparlo: Finder MTP può chiuderlo per te."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia sul telefono"
           }
         }
       }
     },
-    "Collega il telefono al Mac con un cavo USB." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connect the phone to the Mac with a USB cable."
+    "Copia sul telefono…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy to Phone…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Collega il telefono al Mac con un cavo USB."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia sul telefono…"
           }
         }
       }
     },
-    "Collega un telefono Android" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connect an Android Phone"
+    "Crea": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Collega un telefono Android"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea"
           }
         }
       }
     },
-    "Collegamento interrotto" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connection Lost"
+    "Crea una cartella in “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a folder in “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Collegamento interrotto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crea una cartella in “%@”"
           }
         }
       }
     },
-    "Come elenco" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "as List"
+    "Creato:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come elenco"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creato:"
           }
         }
       }
     },
-    "Come icone" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "as Icons"
+    "Data di modifica": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date Modified"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Come icone"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Data di modifica"
           }
         }
       }
     },
-    "Copia file o cartelle dal Mac al telefono" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy files or folders from the Mac to the phone"
+    "Dimensione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia file o cartelle dal Mac al telefono"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione"
           }
         }
       }
     },
-    "Copia la selezione nella cartella Download del Mac" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy the selection to the Mac's Downloads folder"
+    "Dimensione file:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File size:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia la selezione nella cartella Download del Mac"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione file:"
           }
         }
       }
     },
-    "Copia percorso" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy Path"
+    "Dimensione:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia percorso"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dimensione:"
           }
         }
       }
     },
-    "Copia qui" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy Here"
+    "Disponibile:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Available:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia qui"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disponibile:"
           }
         }
       }
     },
-    "Copia sul Mac" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy to Mac"
+    "Dispositivi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devices"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia sul Mac"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivi"
           }
         }
       }
     },
-    "Copia sul Mac in…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy to Mac In…"
+    "Dispositivo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia sul Mac in…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo"
           }
         }
       }
     },
-    "Copia sul telefono" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy to Phone"
+    "Dispositivo Android": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Android Device"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia sul telefono"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dispositivo Android"
           }
         }
       }
     },
-    "Copia sul telefono…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copy to Phone…"
+    "Documento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copia sul telefono…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documento"
           }
         }
       }
     },
-    "Crea" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Create"
+    "Elementi:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Items:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Crea"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elementi:"
           }
         }
       }
     },
-    "Crea una cartella in “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Create a folder in “%@”"
+    "Elenco": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Crea una cartella in “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elenco"
           }
         }
       }
     },
-    "Creato:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Created:"
+    "Elimina": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Creato:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina"
           }
         }
       }
     },
-    "Data di modifica" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Date Modified"
+    "Elimina…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Data di modifica"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina…"
           }
         }
       }
     },
-    "Dimensione" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Size"
+    "Errore USB 0x%@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USB error 0x%@."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dimensione"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errore USB 0x%@."
           }
         }
       }
     },
-    "Dimensione file:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File size:"
+    "Errore generico del dispositivo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General device error."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dimensione file:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errore generico del dispositivo."
           }
         }
       }
     },
-    "Dimensione:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Size:"
+    "Errore: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Error: %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dimensione:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errore: %@"
           }
         }
       }
     },
-    "Disponibile:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Available:"
+    "Esci da Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Finder MTP"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Disponibile:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci da Finder MTP"
           }
         }
       }
     },
-    "Dispositivi" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Devices"
+    "Esiste già un elemento chiamato “%@”.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An item named “%@” already exists."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dispositivi"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esiste già un elemento chiamato “%@”."
           }
         }
       }
     },
-    "Dispositivo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Device"
+    "Espelli": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eject"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dispositivo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espelli"
           }
         }
       }
     },
-    "Dispositivo Android" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Android Device"
+    "File (totale):": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files (total):"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dispositivo Android"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File (totale):"
           }
         }
       }
     },
-    "Documento" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Document"
+    "File:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Documento"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File:"
           }
         }
       }
     },
-    "Elementi:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Items:"
+    "Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elementi:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP"
           }
         }
       }
     },
-    "Elenco" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "List"
+    "Finder MTP – %lld telefoni collegati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – %lld phones connected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elenco"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – %lld telefoni collegati"
           }
         }
       }
     },
-    "Elimina" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete"
+    "Finder MTP – 1 telefono collegato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – 1 phone connected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elimina"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – 1 telefono collegato"
           }
         }
       }
     },
-    "Elimina…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Delete…"
+    "Finder MTP – errore di collegamento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – connection error"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elimina…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – errore di collegamento"
           }
         }
       }
     },
-    "Errore generico del dispositivo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "General device error."
+    "Finder MTP – nessun telefono collegato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – no phone connected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Errore generico del dispositivo."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – nessun telefono collegato"
           }
         }
       }
     },
-    "Errore USB 0x%@." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "USB error 0x%@."
+    "Finder MTP – un telefono richiede attenzione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – a phone needs attention"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Errore USB 0x%@."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP – un telefono richiede attenzione"
           }
         }
       }
     },
-    "Errore: %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Error: %@"
+    "Generali": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Errore: %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generali"
           }
         }
       }
     },
-    "Esiste già un elemento chiamato “%@”." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "An item named “%@” already exists."
+    "Gli elementi esistenti verranno sovrascritti se scegli “Sostituisci”.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Existing items will be overwritten if you choose “Replace”."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Esiste già un elemento chiamato “%@”."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli elementi esistenti verranno sovrascritti se scegli “Sostituisci”."
           }
         }
       }
     },
-    "Espelli" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Eject"
+    "Gli elementi verranno eliminati definitivamente dal telefono. Questa azione non può essere annullata.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The items will be permanently deleted from the phone. This action cannot be undone."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Espelli"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gli elementi verranno eliminati definitivamente dal telefono. Questa azione non può essere annullata."
           }
         }
       }
     },
-    "File (totale):" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Files (total):"
+    "I trasferimenti in corso sono stati interrotti.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfers in progress were interrupted."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File (totale):"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I trasferimenti in corso sono stati interrotti."
           }
         }
       }
     },
-    "File:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Files:"
+    "Icone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icons"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "File:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Icone"
           }
         }
       }
     },
-    "Finder MTP" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Finder MTP"
+    "Ieri, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yesterday, %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Finder MTP"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ieri, %@"
           }
         }
       }
     },
-    "Generali" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "General"
+    "Il dispositivo ha risposto con l'errore 0x%@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device responded with error 0x%@."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Generali"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il dispositivo ha risposto con l'errore 0x%@."
           }
         }
       }
     },
-    "Gli elementi esistenti verranno sovrascritti se scegli “Sostituisci”." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Existing items will be overwritten if you choose “Replace”."
+    "Il dispositivo non accetta questo nome.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device does not accept this name."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gli elementi esistenti verranno sovrascritti se scegli “Sostituisci”."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il dispositivo non accetta questo nome."
           }
         }
       }
     },
-    "Gli elementi verranno eliminati definitivamente dal telefono. Questa azione non può essere annullata." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The items will be permanently deleted from the phone. This action cannot be undone."
+    "Il dispositivo non espone un'interfaccia MTP utilizzabile.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device does not provide a usable MTP interface."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Gli elementi verranno eliminati definitivamente dal telefono. Questa azione non può essere annullata."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il dispositivo non espone un'interfaccia MTP utilizzabile."
           }
         }
       }
     },
-    "I trasferimenti in corso sono stati interrotti." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Transfers in progress were interrupted."
+    "Il dispositivo non è collegato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device is not connected."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I trasferimenti in corso sono stati interrotti."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il dispositivo non è collegato."
           }
         }
       }
     },
-    "Icone" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icons"
+    "Il dispositivo è occupato, riprova tra poco.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device is busy, try again shortly."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Icone"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il dispositivo è occupato, riprova tra poco."
           }
         }
       }
     },
-    "Ieri, %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Yesterday, %@"
+    "Il nome non può contenere i caratteri / \\ : * ? \" < > |": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The name can't contain the characters / \\ : * ? \" < > |"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ieri, %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il nome non può contenere i caratteri / \\ : * ? \" < > |"
           }
         }
       }
     },
-    "Il dispositivo è occupato, riprova tra poco." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device is busy, try again shortly."
+    "Il nome “%@” è già in uso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The name “%@” is already taken"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il dispositivo è occupato, riprova tra poco."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il nome “%@” è già in uso"
           }
         }
       }
     },
-    "Il dispositivo ha risposto con l'errore 0x%@." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device responded with error 0x%@."
+    "Il telefono non mostra nessuna memoria. Sbloccalo e scegli “Trasferimento file” nella notifica USB.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone shows no storage. Unlock it and choose “File transfer” in the USB notification."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il dispositivo ha risposto con l'errore 0x%@."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono non mostra nessuna memoria. Sbloccalo e scegli “Trasferimento file” nella notifica USB."
           }
         }
       }
     },
-    "Il dispositivo non accetta questo nome." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device does not accept this name."
+    "Il telefono non risponde (tempo scaduto). Controlla che sia sbloccato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone is not responding (timed out). Make sure it is unlocked."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il dispositivo non accetta questo nome."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono non risponde (tempo scaduto). Controlla che sia sbloccato."
           }
         }
       }
     },
-    "Il dispositivo non è collegato." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device is not connected."
+    "Il telefono è bloccato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Phone Is Locked"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il dispositivo non è collegato."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono è bloccato"
           }
         }
       }
     },
-    "Il dispositivo non espone un'interfaccia MTP utilizzabile." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device does not provide a usable MTP interface."
+    "Il telefono è già in uso da un'altra app (per esempio Acquisizione Immagine, Foto o Android File Transfer).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone is already in use by another app (for example Image Capture, Photos or Android File Transfer)."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il dispositivo non espone un'interfaccia MTP utilizzabile."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono è già in uso da un'altra app (per esempio Acquisizione Immagine, Foto o Android File Transfer)."
           }
         }
       }
     },
-    "Il nome “%@” è già in uso" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The name “%@” is already taken"
+    "Il telefono è stato scollegato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Phone Was Disconnected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il nome “%@” è già in uso"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono è stato scollegato"
           }
         }
       }
     },
-    "Il nome non può contenere i caratteri / \\ : * ? \" < > |" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The name can't contain the characters / \\ : * ? \" < > |"
+    "Il telefono è stato scollegato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The phone was disconnected."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il nome non può contenere i caratteri / \\ : * ? \" < > |"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il telefono è stato scollegato."
           }
         }
       }
     },
-    "Il telefono è bloccato" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The Phone Is Locked"
+    "Impossibile accedere a “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Can't Access “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono è bloccato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile accedere a “%@”"
           }
         }
       }
     },
-    "Il telefono è già in uso da un'altra app (per esempio Acquisizione Immagine, Foto o Android File Transfer)." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The phone is already in use by another app (for example Image Capture, Photos or Android File Transfer)."
+    "Impossibile aprire “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t open “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono è già in uso da un'altra app (per esempio Acquisizione Immagine, Foto o Android File Transfer)."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile aprire “%@”"
           }
         }
       }
     },
-    "Il telefono è stato scollegato" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The Phone Was Disconnected"
+    "Impossibile creare la cartella “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t create the folder “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono è stato scollegato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile creare la cartella “%@”"
           }
         }
       }
     },
-    "Il telefono è stato scollegato." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The phone was disconnected."
+    "Impossibile rinominare “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t rename “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono è stato scollegato."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile rinominare “%@”"
           }
         }
       }
     },
-    "Il telefono non mostra nessuna memoria. Sbloccalo e scegli “Trasferimento file” nella notifica USB." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The phone shows no storage. Unlock it and choose “File transfer” in the USB notification."
+    "In uso da un'altra app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In use by another app"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono non mostra nessuna memoria. Sbloccalo e scegli “Trasferimento file” nella notifica USB."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In uso da un'altra app"
           }
         }
       }
     },
-    "Il telefono non risponde (tempo scaduto). Controlla che sia sbloccato." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The phone is not responding (timed out). Make sure it is unlocked."
+    "Indietro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Il telefono non risponde (tempo scaduto). Controlla che sia sbloccato."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indietro"
           }
         }
       }
     },
-    "Impossibile accedere a “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Can't Access “%@”"
+    "Informazioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile accedere a “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni"
           }
         }
       }
     },
-    "Impossibile aprire “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couldn’t open “%@”"
+    "Informazioni su Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Finder MTP"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile aprire “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni su Finder MTP"
           }
         }
       }
     },
-    "Impossibile creare la cartella “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couldn’t create the folder “%@”"
+    "Informazioni su Finder MTP: versione, autore, licenza": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Finder MTP: version, author, license"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile creare la cartella “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni su Finder MTP: versione, autore, licenza"
           }
         }
       }
     },
-    "Impossibile rinominare “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Couldn’t rename “%@”"
+    "Inserisci un percorso (es. ~/DCIM/Camera oppure /Scheda SD/Music)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter a path (e.g. ~/DCIM/Camera or /SD card/Music)"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Impossibile rinominare “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci un percorso (es. ~/DCIM/Camera oppure /Scheda SD/Music)"
           }
         }
       }
     },
-    "Indietro" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Back"
+    "Interna": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Internal"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Indietro"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interna"
           }
         }
       }
     },
-    "Informazioni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Info"
+    "L'elemento non esiste più sul dispositivo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The item no longer exists on the device."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'elemento non esiste più sul dispositivo."
           }
         }
       }
     },
-    "Informazioni su Finder MTP" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "About Finder MTP"
+    "L'elemento non esiste più sul telefono.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The item no longer exists on the phone."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informazioni su Finder MTP"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'elemento non esiste più sul telefono."
           }
         }
       }
     },
-    "Informazioni su Finder MTP: versione, autore, licenza" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "About Finder MTP: version, author, license"
+    "L'elemento è protetto da scrittura.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The item is write-protected."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Informazioni su Finder MTP: versione, autore, licenza"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'elemento è protetto da scrittura."
           }
         }
       }
     },
-    "Inserisci un percorso (es. ~/DCIM/Camera oppure /Scheda SD/Music)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Enter a path (e.g. ~/DCIM/Camera or /SD card/Music)"
+    "La comunicazione con “%@” si è interrotta. Ricollega il telefono o selezionalo nella barra laterale per riprovare.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Communication with “%@” was interrupted. Reconnect the phone or select it in the sidebar to try again."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Inserisci un percorso (es. ~/DCIM/Camera oppure /Scheda SD/Music)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La comunicazione con “%@” si è interrotta. Ricollega il telefono o selezionalo nella barra laterale per riprovare."
           }
         }
       }
     },
-    "Interna" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Internal"
+    "La memoria del dispositivo è piena.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device storage is full."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interna"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria del dispositivo è piena."
           }
         }
       }
     },
-    "L'elemento è protetto da scrittura." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The item is write-protected."
+    "La memoria non è disponibile (telefono bloccato?).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The storage is not available (is the phone locked?)."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'elemento è protetto da scrittura."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria non è disponibile (telefono bloccato?)."
           }
         }
       }
     },
-    "L'elemento non esiste più sul dispositivo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The item no longer exists on the device."
+    "La memoria è di sola lettura.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The storage is read-only."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'elemento non esiste più sul dispositivo."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La memoria è di sola lettura."
           }
         }
       }
     },
-    "L'elemento non esiste più sul telefono." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The item no longer exists on the phone."
+    "Libera il telefono e riprova": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free the Phone and Try Again"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "L'elemento non esiste più sul telefono."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Libera il telefono e riprova"
           }
         }
       }
     },
-    "La comunicazione con “%@” si è interrotta. Ricollega il telefono o selezionalo nella barra laterale per riprovare." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Communication with “%@” was interrupted. Reconnect the phone or select it in the sidebar to try again."
+    "Licenza:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "License:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La comunicazione con “%@” si è interrotta. Ricollega il telefono o selezionalo nella barra laterale per riprovare."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenza:"
           }
         }
       }
     },
-    "La memoria del dispositivo è piena." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device storage is full."
+    "Memoria": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Storage"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La memoria del dispositivo è piena."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria"
           }
         }
       }
     },
-    "La memoria è di sola lettura." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The storage is read-only."
+    "Memoria interna": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Internal storage"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La memoria è di sola lettura."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria interna"
           }
         }
       }
     },
-    "La memoria non è disponibile (telefono bloccato?)." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The storage is not available (is the phone locked?)."
+    "Memoria non valida.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid storage."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "La memoria non è disponibile (telefono bloccato?)."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria non valida."
           }
         }
       }
     },
-    "Libera il telefono e riprova" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Free the Phone and Try Again"
+    "Memoria principale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Main Storage"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Libera il telefono e riprova"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memoria principale"
           }
         }
       }
     },
-    "Licenza:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "License:"
+    "Modificato:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modified:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Licenza:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modificato:"
           }
         }
       }
     },
-    "Memoria" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Storage"
+    "Mostra file nascosti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Hidden Files"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memoria"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra file nascosti"
           }
         }
       }
     },
-    "Memoria interna" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Internal storage"
+    "Mostra i trasferimenti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show transfers"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memoria interna"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra i trasferimenti"
           }
         }
       }
     },
-    "Memoria non valida." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invalid storage."
+    "Mostra la posizione precedente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the previous location"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memoria non valida."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra la posizione precedente"
           }
         }
       }
     },
-    "Memoria principale" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Main Storage"
+    "Mostra la posizione successiva": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the next location"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Memoria principale"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra la posizione successiva"
           }
         }
       }
     },
-    "Modificato:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modified:"
+    "Mostra nel Finder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Modificato:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra nel Finder"
           }
         }
       }
     },
-    "Mostra file nascosti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show Hidden Files"
+    "Mostra o nascondi il pannello informazioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show or hide the info panel"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra file nascosti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra o nascondi il pannello informazioni"
           }
         }
       }
     },
-    "Mostra i trasferimenti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show transfers"
+    "Nascondi file nascosti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide Hidden Files"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra i trasferimenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nascondi file nascosti"
           }
         }
       }
     },
-    "Mostra la posizione precedente" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See the previous location"
+    "Nessun risultato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra la posizione precedente"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun risultato"
           }
         }
       }
     },
-    "Mostra la posizione successiva" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See the next location"
+    "Nessun telefono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Phone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra la posizione successiva"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun telefono"
           }
         }
       }
     },
-    "Mostra nel Finder" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show in Finder"
+    "Nessun telefono aperto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No phone open"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra nel Finder"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun telefono aperto"
           }
         }
       }
     },
-    "Mostra o nascondi il pannello informazioni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Show or hide the info panel"
+    "Nessun telefono collegato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No phone connected"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mostra o nascondi il pannello informazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun telefono collegato"
           }
         }
       }
     },
-    "Nascondi file nascosti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Hide Hidden Files"
+    "Nessun trasferimento": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No transfers"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nascondi file nascosti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun trasferimento"
           }
         }
       }
     },
-    "Nessun risultato" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No results"
+    "Nome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun risultato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
           }
         }
       }
     },
-    "Nessun telefono" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No Phone"
+    "Nome non valido": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid name"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun telefono"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome non valido"
           }
         }
       }
     },
-    "Nessun telefono aperto" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No phone open"
+    "Nome:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun telefono aperto"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome:"
           }
         }
       }
     },
-    "Nessun telefono collegato" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No phone connected"
+    "Nuova cartella": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun telefono collegato"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuova cartella"
           }
         }
       }
     },
-    "Nessun trasferimento" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "No transfers"
+    "Nuova finestra": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Window"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nessun trasferimento"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuova finestra"
           }
         }
       }
     },
-    "Nome" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Name"
+    "Nuovo nome per “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New name for “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nome"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuovo nome per “%@”"
           }
         }
       }
     },
-    "Nome non valido" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invalid name"
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nome non valido"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
           }
         }
       }
     },
-    "Nome:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Name:"
+    "Oggetto padre non valido.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid parent object."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nome:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oggetto padre non valido."
           }
         }
       }
     },
-    "Nuova cartella" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "New Folder"
+    "Oggi, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today, %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuova cartella"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oggi, %@"
           }
         }
       }
     },
-    "Nuovo nome per “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "New name for “%@”"
+    "Operazione annullata dal dispositivo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device cancelled the operation."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Nuovo nome per “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operazione annullata dal dispositivo."
           }
         }
       }
     },
-    "Oggetto padre non valido." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invalid parent object."
+    "Operazione annullata.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operation cancelled."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oggetto padre non valido."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operazione annullata."
           }
         }
       }
     },
-    "Oggi, %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Today, %@"
+    "Operazione non supportata dal dispositivo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operation not supported by the device."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Oggi, %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operazione non supportata dal dispositivo."
           }
         }
       }
     },
-    "OK" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+    "Ottieni informazioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Info"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "OK"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ottieni informazioni"
           }
         }
       }
     },
-    "Operazione annullata dal dispositivo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "The device cancelled the operation."
+    "Parametro non valido.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid parameter."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Operazione annullata dal dispositivo."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parametro non valido."
           }
         }
       }
     },
-    "Operazione annullata." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Operation cancelled."
+    "Percorso completo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full Path"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Operazione annullata."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorso completo"
           }
         }
       }
     },
-    "Operazione non supportata dal dispositivo." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Operation not supported by the device."
+    "Percorso:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Path:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Operazione non supportata dal dispositivo."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorso:"
           }
         }
       }
     },
-    "Ottieni informazioni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Get Info"
+    "Posizione:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ottieni informazioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizione:"
           }
         }
       }
     },
-    "Parametro non valido." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invalid parameter."
+    "Posizioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Locations"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Parametro non valido."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Posizioni"
           }
         }
       }
     },
-    "Percorso completo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Full Path"
+    "Preferiti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percorso completo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferiti"
           }
         }
       }
     },
-    "Percorso:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Path:"
+    "Rimovibile": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removable"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Percorso:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimovibile"
           }
         }
       }
     },
-    "Posizione:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Where:"
+    "Rimuovi completati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear Completed"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Posizione:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi completati"
           }
         }
       }
     },
-    "Posizioni" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Locations"
+    "Rimuovi dai preferiti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Favorites"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Posizioni"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi dai preferiti"
           }
         }
       }
     },
-    "Preferiti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Favorites"
+    "Rinomina": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Preferiti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rinomina"
           }
         }
       }
     },
-    "Rimovibile" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Removable"
+    "Rinomina…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rimovibile"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rinomina…"
           }
         }
       }
     },
-    "Rimuovi completati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Clear Completed"
+    "Riprova": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rimuovi completati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
           }
         }
       }
     },
-    "Rimuovi dai preferiti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Remove from Favorites"
+    "Risposta non valida dal dispositivo (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid response from the device (%@)."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rimuovi dai preferiti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risposta non valida dal dispositivo (%@)."
           }
         }
       }
     },
-    "Rinomina" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rename"
+    "Salta esistenti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip Existing"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rinomina"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salta esistenti"
           }
         }
       }
     },
-    "Rinomina…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rename…"
+    "Sblocca il telefono.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock the phone."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Rinomina…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sblocca il telefono."
           }
         }
       }
     },
-    "Riprova" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Retry"
+    "Scaricato – %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied – %@"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Riprova"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scaricato – %@"
           }
         }
       }
     },
-    "Risposta non valida dal dispositivo (%@)." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Invalid response from the device (%@)."
+    "Scegli dove copiare gli elementi selezionati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose where to copy the selected items"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Risposta non valida dal dispositivo (%@)."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli dove copiare gli elementi selezionati"
           }
         }
       }
     },
-    "Salta esistenti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Skip Existing"
+    "Scegli i file o le cartelle da copiare in “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the files or folders to copy to “%@”"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Salta esistenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli i file o le cartelle da copiare in “%@”"
           }
         }
       }
     },
-    "Sblocca il telefono." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Unlock the phone."
+    "Scegli un nome diverso.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a different name."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sblocca il telefono."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un nome diverso."
           }
         }
       }
     },
-    "Scaricato – %@" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Copied – %@"
+    "Scegli un telefono": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a Phone"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scaricato – %@"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un telefono"
           }
         }
       }
     },
-    "Scegli dove copiare gli elementi selezionati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose where to copy the selected items"
+    "Scheda SD": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SD card"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli dove copiare gli elementi selezionati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scheda SD"
           }
         }
       }
     },
-    "Scegli i file o le cartelle da copiare in “%@”" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose the files or folders to copy to “%@”"
+    "Se non succede nulla, sblocca il telefono.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If nothing happens, unlock the phone."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli i file o le cartelle da copiare in “%@”"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se non succede nulla, sblocca il telefono."
           }
         }
       }
     },
-    "Scegli un nome diverso." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose a different name."
+    "Seleziona un elemento per vederne le informazioni.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an item to see its info."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli un nome diverso."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona un elemento per vederne le informazioni."
           }
         }
       }
     },
-    "Scegli un telefono" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose a Phone"
+    "Sessione MTP non aperta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MTP session not open."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scegli un telefono"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sessione MTP non aperta."
           }
         }
       }
     },
-    "Scheda SD" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "SD card"
+    "Sfoglia i file di un telefono Android collegato via USB,\ncome faresti con il Finder.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Browse the files of an Android phone connected via USB,\njust like in the Finder."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Scheda SD"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sfoglia i file di un telefono Android collegato via USB,\ncome faresti con il Finder."
           }
         }
       }
     },
-    "Se non succede nulla, sblocca il telefono." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "If nothing happens, unlock the phone."
+    "Sorgenti:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source code:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se non succede nulla, sblocca il telefono."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorgenti:"
           }
         }
       }
     },
-    "Seleziona un elemento per vederne le informazioni." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Select an item to see its info."
+    "Sostituisci": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Seleziona un elemento per vederne le informazioni."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sostituisci"
           }
         }
       }
     },
-    "Sessione MTP non aperta." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "MTP session not open."
+    "Telefoni collegati": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected phones"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sessione MTP non aperta."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefoni collegati"
           }
         }
       }
     },
-    "Sfoglia i file di un telefono Android collegato via USB,\ncome faresti con il Finder." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Browse the files of an Android phone connected via USB,\njust like in the Finder."
+    "Telefono bloccato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone locked"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sfoglia i file di un telefono Android collegato via USB,\ncome faresti con il Finder."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Telefono bloccato"
           }
         }
       }
     },
-    "Sorgenti:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Source code:"
+    "Tipo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sorgenti:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
           }
         }
       }
     },
-    "Sostituisci" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Replace"
+    "Tipo:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sostituisci"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo:"
           }
         }
       }
     },
-    "Telefoni collegati" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Connected phones"
+    "Tocca la notifica “Ricarica tramite USB” e scegli “Trasferimento file”.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the “Charging this device via USB” notification and choose “File transfer”."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Telefoni collegati"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocca la notifica “Ricarica tramite USB” e scegli “Trasferimento file”."
           }
         }
       }
     },
-    "Tipo" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kind"
+    "Trasferimenti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transfers"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tipo"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trasferimenti"
           }
         }
       }
     },
-    "Tipo:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kind:"
+    "Un telefono può essere usato da una sola finestra alla volta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A phone can be used by only one window at a time."
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tipo:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un telefono può essere usato da una sola finestra alla volta."
           }
         }
       }
     },
-    "Tocca la notifica “Ricarica tramite USB” e scegli “Trasferimento file”." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tap the “Charging this device via USB” notification and choose “File transfer”."
+    "Utilizzato:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used:"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tocca la notifica “Ricarica tramite USB” e scegli “Trasferimento file”."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilizzato:"
           }
         }
       }
     },
-    "Trasferimenti" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Transfers"
+    "Vai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Trasferimenti"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai"
           }
         }
       }
     },
-    "Un telefono può essere usato da una sola finestra alla volta." : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "A phone can be used by only one window at a time."
+    "Vai alla cartella": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to Folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Un telefono può essere usato da una sola finestra alla volta."
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai alla cartella"
           }
         }
       }
     },
-    "Utilizzato:" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Used:"
+    "Vai alla cartella…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go to Folder…"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Utilizzato:"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vai alla cartella…"
           }
         }
       }
     },
-    "Vai" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Go"
+    "Versione %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (%@)"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vai"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versione %@ (%@)"
           }
         }
       }
     },
-    "Vai alla cartella" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Go to Folder"
+    "Vista": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vai alla cartella"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vista"
           }
         }
       }
     },
-    "Vai alla cartella…" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Go to Folder…"
+    "Vuoi eliminare %lld elementi?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do you want to delete %lld items?"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vai alla cartella…"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuoi eliminare %lld elementi?"
           }
         }
       }
     },
-    "Versione %@ (%@)" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Version %@ (%@)"
+    "Vuoi eliminare “%@”?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do you want to delete “%@”?"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Versione %@ (%@)"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vuoi eliminare “%@”?"
           }
         }
       }
     },
-    "Vista" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "View"
+    "cartella senza titolo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "untitled folder"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vista"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cartella senza titolo"
           }
         }
       }
     },
-    "Vuoi eliminare “%@”?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Do you want to delete “%@”?"
+    "“%@” è già aperto in un'altra finestra": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” Is Already Open in Another Window"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vuoi eliminare “%@”?"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” è già aperto in un'altra finestra"
           }
         }
       }
     },
-    "Vuoi eliminare %lld elementi?" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Do you want to delete %lld items?"
+    "“%@” è in uso da un'altra app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” Is in Use by Another App"
           }
         },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vuoi eliminare %lld elementi?"
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” è in uso da un'altra app"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

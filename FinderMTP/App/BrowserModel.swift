@@ -35,6 +35,8 @@ final class BrowserModel: ObservableObject {
         let message: String
         /// Il telefono è occupato da un'altra app: l'avviso propone di liberarlo.
         var busyDevice: MTPDeviceRef?
+        /// Avviso "telefono bloccato": si chiude da solo quando il telefono viene sbloccato.
+        var isLockNotice = false
     }
 
     struct UploadConflict: Identifiable {
@@ -49,7 +51,9 @@ final class BrowserModel: ObservableObject {
     @Published private(set) var connectionState: ConnectionState = .disconnected
     @Published private(set) var device: MTPDeviceRef?
     @Published private(set) var deviceModel = ""
-    @Published private(set) var storages: [RemoteItem] = []
+    @Published private(set) var storages: [RemoteItem] = [] {
+        didSet { storagesChanged(from: oldValue) }
+    }
     @Published private(set) var quickLinks: [String] = []
     @Published private(set) var currentPath = "/"
     @Published private(set) var homePath = "/"
@@ -83,7 +87,11 @@ final class BrowserModel: ObservableObject {
     // MARK: - Stato interno
 
     private var fileSystem: MTPFileSystem?
+    /// La finestra che mostra questo browser (per portarla in primo piano dal menu di stato).
+    weak var window: NSWindow?
     private var connectTask: Task<Void, Never>?
+    /// Controlla periodicamente se il telefono bloccato è stato sbloccato.
+    private var unlockWatch: Task<Void, Never>?
     private var backStack: [String] = []
     private var forwardStack: [String] = []
     private var loadToken = 0
@@ -181,6 +189,7 @@ final class BrowserModel: ObservableObject {
         device = target
         connectionState = .connecting
         WindowRegistry.shared.claim(target.id, by: self)
+        StatusCenter.shared.set(.opening, for: target.id)
 
         connectTask = Task { [weak self] in
             do {
@@ -198,6 +207,8 @@ final class BrowserModel: ObservableObject {
                 self.deviceModel = fs.deviceInfo.model
                 self.storages = await fs.storageItems
                 self.connectionState = .connected
+                StatusCenter.shared.set(self.storages.isEmpty ? .warning(String(localized: "Telefono bloccato")) : .open,
+                                        for: target.id)
                 self.bookmarks = BookmarkStore.bookmarks(for: target.persistentKey)
                 self.backStack = []
                 self.forwardStack = []
@@ -206,8 +217,12 @@ final class BrowserModel: ObservableObject {
                 if self.storages.isEmpty {
                     self.homePath = "/"
                     await self.load("/", history: .none)
-                    self.errorAlert = ErrorAlert(title: String(localized: "Il telefono è bloccato"),
-                                                 message: MTPError(kind: .noStorage).localizedDescription)
+                    if self.storages.isEmpty {
+                        self.errorAlert = ErrorAlert(title: String(localized: "Il telefono è bloccato"),
+                                                     message: MTPError(kind: .noStorage).localizedDescription,
+                                                     isLockNotice: true)
+                        self.watchForUnlock(fs)
+                    }
                 } else {
                     self.homePath = self.storages.count == 1 ? self.storages[0].path : "/"
                     await self.load(self.homePath, history: .none)
@@ -227,12 +242,14 @@ final class BrowserModel: ObservableObject {
         WindowRegistry.shared.release(target.id, by: self)
         manuallyEjected.insert(target.id)
         if let usb = error as? USBError, usb.isBusy {
+            StatusCenter.shared.set(.warning(String(localized: "In uso da un'altra app")), for: target.id)
             errorAlert = ErrorAlert(
                 title: String(localized: "“\(target.displayName)” è in uso da un'altra app"),
                 message: String(localized: "Chiudi Acquisizione Immagine, Foto, Android File Transfer o altre app che usano il telefono, poi riprova.\n\nSpesso è il servizio di sistema “ptpcamerad” a occuparlo: Finder MTP può chiuderlo per te."),
                 busyDevice: target)
             return
         }
+        StatusCenter.shared.set(.error(ErrorText.describe(error)), for: target.id)
         errorAlert = ErrorAlert(title: String(localized: "Impossibile accedere a “\(target.displayName)”"),
                                 message: ErrorText.describe(error))
     }
@@ -253,6 +270,12 @@ final class BrowserModel: ObservableObject {
         }
     }
 
+    /// Porta in primo piano la finestra.
+    func bringToFront() {
+        NSApp.activate()
+        window?.makeKeyAndOrderFront(nil)
+    }
+
     func retry(_ target: MTPDeviceRef) {
         errorAlert = nil
         connect(target)
@@ -262,6 +285,7 @@ final class BrowserModel: ObservableObject {
         guard fileSystem === fs, connectionState == .connected, let target = device else { return }
         disconnect()
         manuallyEjected.insert(target.id)
+        StatusCenter.shared.set(.error(String(localized: "Collegamento interrotto")), for: target.id)
         errorAlert = ErrorAlert(title: String(localized: "Collegamento interrotto"),
                                 message: String(localized: "La comunicazione con “\(target.displayName)” si è interrotta. Ricollega il telefono o selezionalo nella barra laterale per riprovare."))
     }
@@ -284,11 +308,16 @@ final class BrowserModel: ObservableObject {
     func disconnect() {
         connectTask?.cancel()
         connectTask = nil
+        unlockWatch?.cancel()
+        unlockWatch = nil
         for t in transfers where t.isRunning { t.cancel() }
         if let fileSystem {
             Task { await fileSystem.close() }
         }
-        if let id = device?.id { WindowRegistry.shared.release(id, by: self) }
+        if let id = device?.id {
+            WindowRegistry.shared.release(id, by: self)
+            StatusCenter.shared.clear(id)
+        }
         fileSystem = nil
         device = nil
         deviceModel = ""
@@ -302,6 +331,42 @@ final class BrowserModel: ObservableObject {
         backStack = []
         forwardStack = []
         updateHistoryFlags()
+    }
+
+    /// Tiene allineato lo stato nella barra di stato con le memorie visibili:
+    /// nessuna memoria = telefono bloccato (giallo), altrimenti aperto (verde).
+    private func storagesChanged(from old: [RemoteItem]) {
+        guard connectionState == .connected, let id = device?.id else { return }
+        if storages.isEmpty {
+            StatusCenter.shared.set(.warning(String(localized: "Telefono bloccato")), for: id)
+            return
+        }
+        StatusCenter.shared.set(.open, for: id)
+        guard old.isEmpty else { return }
+        // Il telefono è appena stato sbloccato.
+        unlockWatch?.cancel()
+        unlockWatch = nil
+        if errorAlert?.isLockNotice == true { errorAlert = nil }
+        homePath = storages.count == 1 ? storages[0].path : "/"
+        if currentPath == "/" && homePath != "/" { navigate(to: homePath) }
+        Task { await loadQuickLinks() }
+    }
+
+    /// Finché il telefono resta bloccato, ricontrolla le memorie ogni 2 secondi.
+    private func watchForUnlock(_ fs: MTPFileSystem) {
+        unlockWatch?.cancel()
+        unlockWatch = Task { [weak self] in
+            while !Task.isCancelled {
+                try? await Task.sleep(nanoseconds: 2_000_000_000)
+                guard !Task.isCancelled, let self, self.fileSystem === fs, self.storages.isEmpty else { return }
+                if let updated = try? await fs.reloadStorages(), !updated.isEmpty {
+                    guard !Task.isCancelled, self.fileSystem === fs else { return }
+                    self.storages = updated.map(fs.item(for:))
+                    if self.currentPath == "/" { self.items = self.storages }
+                    return
+                }
+            }
+        }
     }
 
     private func loadQuickLinks() async {
@@ -820,11 +885,17 @@ enum BookmarkStore {
     }
 }
 
-/// Evita che due finestre aprano lo stesso telefono (MTP ammette un solo programma alla volta).
+/// Finestre aperte e telefono usato da ciascuna: un telefono può stare in una sola finestra
+/// (MTP ammette un solo programma alla volta).
 @MainActor
 final class WindowRegistry {
     static let shared = WindowRegistry()
     private var owners: [UInt64: ObjectIdentifier] = [:]
+    private var models: [WeakModel] = []
+
+    private struct WeakModel {
+        weak var model: BrowserModel?
+    }
 
     func isInUse(_ id: UInt64) -> Bool { owners[id] != nil }
 
@@ -839,6 +910,29 @@ final class WindowRegistry {
 
     func release(_ id: UInt64, by model: BrowserModel) {
         if owners[id] == ObjectIdentifier(model) { owners.removeValue(forKey: id) }
+    }
+
+    // MARK: Finestre
+
+    func register(_ model: BrowserModel) {
+        models.removeAll { $0.model == nil || $0.model === model }
+        models.append(WeakModel(model: model))
+    }
+
+    func unregister(_ model: BrowserModel) {
+        models.removeAll { $0.model == nil || $0.model === model }
+    }
+
+    var openModels: [BrowserModel] { models.compactMap(\.model) }
+
+    /// La finestra che ha aperto il telefono, se c'è.
+    func model(showing id: UInt64) -> BrowserModel? {
+        openModels.first { $0.device?.id == id }
+    }
+
+    /// Una finestra aperta senza telefono, riutilizzabile.
+    var idleModel: BrowserModel? {
+        openModels.first { $0.connectionState == .disconnected && $0.window?.isVisible == true }
     }
 }
 

@@ -43,6 +43,9 @@ to import photos: choose **Free the Phone and Try Again** in the alert and Finde
 - Double-click a file to open it with the default app. Space: Quick Look.
 - Info panel (⌘I) with dates, sizes and free storage space.
 - Multiple windows (⌘N), each with a different phone.
+- Menu bar icon: gray with no phones, green with phones connected, yellow when a phone needs
+  attention (locked, in use by another app), red on errors. Its menu lists the connected phones:
+  click one to open it. The app stays in the menu bar even with no windows open.
 - Italian and English interface: the language follows the system settings.
 
 ## Shortcuts
