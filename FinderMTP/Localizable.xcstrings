@@ -1399,6 +1399,54 @@
         }
       }
     },
+    "Guida di Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP Help"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida di Finder MTP"
+          }
+        }
+      }
+    },
+    "Guida utente di Finder MTP": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder MTP User Guide"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida utente di Finder MTP"
+          }
+        }
+      }
+    },
+    "Guida:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guide:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida:"
+          }
+        }
+      }
+    },
     "I trasferimenti in corso sono stati interrotti.": {
       "localizations": {
         "en": {

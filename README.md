@@ -1,102 +1,76 @@
 # Finder MTP
 
-🇮🇹 Italiano · [🇬🇧 English](README.en.md)
+🇬🇧 English · [🇮🇹 Italiano](README.it.md)
 
-App macOS nativa (SwiftUI) per sfogliare il contenuto di un telefono Android collegato via USB,
-con l'aspetto del Finder.
+A native macOS app (SwiftUI) to browse the contents of an Android phone connected via USB,
+with the look of the Finder.
 
-## Installazione
+**📖 User guide: <https://zufolo441.github.io/FinderMTP/>** (also in the app: Help › Finder MTP Help, ⌘?)
 
-Con Homebrew:
+## Installation
+
+With Homebrew:
 
 ```sh
 brew install --cask zufolo441/tap/finder-mtp
 ```
 
-Oppure scarica il DMG o il PKG dalle [release](https://github.com/zufolo441/FinderMTP/releases).
-L'app non è firmata con un Developer ID: se al primo avvio macOS la blocca, vai in
-**Impostazioni di Sistema › Privacy e sicurezza** e premi **Apri comunque**.
+Or download the DMG or PKG from the [releases](https://github.com/zufolo441/FinderMTP/releases).
+The app is not signed with a Developer ID: if macOS blocks it on first launch, go to
+**System Settings › Privacy & Security** and click **Open Anyway**.
 
-Requisiti: macOS 15 o successivo, Mac con Apple Silicon o Intel.
+Requirements: macOS 15 or later, Mac with Apple Silicon or Intel.
 
-## Uso
+## Highlights
 
-1. Collega il telefono al Mac con un cavo USB e sbloccalo.
-2. Sul telefono tocca la notifica **Ricarica tramite USB** e scegli **Trasferimento file**.
-3. Apri Finder MTP: il telefono compare in **Dispositivi** e viene aperto da solo.
+- Finder-style window: sidebar with phones, storage, Android folders and favorites; list and icon views, Quick Look.
+- Copy to and from the Mac, also by drag and drop; keep browsing while copying from the phone.
+- Several phones at once, one per window; menu bar icon showing their status.
+- Frees the phone from `ptpcamerad` when macOS holds it for photo import.
+- No drivers: MTP implemented in Swift on top of IOUSBHost. Italian and English interface.
 
-Se Finder MTP dice che il telefono è **in uso da un'altra app**, chiudi Acquisizione Immagine, Foto
-o Android File Transfer. Spesso il telefono è occupato da `ptpcamerad`, il servizio che macOS avvia
-per importare le foto: dall'avviso scegli **Libera il telefono e riprova** e Finder MTP lo chiude per te.
+## Development
 
-## Funzioni
+Open `FinderMTP.xcodeproj` in Xcode and press ▶︎ (⌘R). There are no external dependencies:
+the MTP protocol is implemented in Swift on top of the macOS IOUSBHost framework.
 
-- Barra laterale con i telefoni collegati (con espulsione), le memorie (memoria interna, scheda SD)
-  e le cartelle standard di Android (DCIM, Download, Pictures, Documents, Music, Movies) più i tuoi preferiti,
-  ricordati per ogni telefono.
-- Vista a elenco (colonne ordinabili: nome, data, dimensione, tipo) e a icone, ricerca nella cartella.
-- Barra strumenti: Indietro/Avanti, vista, Azioni, Copia sul telefono, Copia sul Mac, Trasferimenti,
-  **Dispositivi**, Informazioni.
-- Copia dal telefono al Mac (anche di cartelle) in ~/Download o in una cartella a scelta, o trascinando i file nel Finder.
-- Copia dal Mac al telefono, anche trascinando file e cartelle nella finestra o su una cartella.
-- Avanzamento e annullamento dei trasferimenti; durante una copia dal telefono si può continuare a navigare.
-- Nuova cartella, rinomina, eliminazione, copia percorso.
-- Doppio clic su un file: lo apre con l'app predefinita. Spazio: Anteprima rapida.
-- Pannello Informazioni (⌘I) con date, dimensioni e spazio libero della memoria.
-- Più finestre (⌘N), ognuna con un telefono diverso.
-- Icona nella barra di stato: grigia senza telefoni, verde con telefoni collegati, gialla se un telefono
-  richiede attenzione (bloccato, in uso da un'altra app), rossa in caso di errore. Il menu elenca i telefoni
-  collegati: un clic apre quello scelto. L'app resta attiva nella barra di stato anche senza finestre aperte.
-- Interfaccia in italiano e inglese: la lingua segue le impostazioni di sistema.
+- `FinderMTP/MTP` – PTP/MTP protocol (`PTP.swift`, `MTPConnection.swift`), USB transport (`USBTransport.swift`),
+  phone detection (`DeviceMonitor.swift`) and path-based view of the contents (`MTPFileSystem.swift`).
+- `FinderMTP/App` – app startup, menus, `BrowserModel` (window state).
+- `FinderMTP/Models` – phone items, transfers.
+- `FinderMTP/Views` – SwiftUI interface.
+- `scripts/genera-icona.swift` – draws the icon and generates all sizes.
+- `docs` – user guide (Hugo + Hextra).
 
-## Scorciatoie
+Texts live in the String Catalog `FinderMTP/Localizable.xcstrings` (source language: Italian).
 
-| Azione | Tasti |
-|---|---|
-| Nuova cartella | ⇧⌘N |
-| Apri / Cartella superiore | ⌘↓ / ⌘↑ |
-| Indietro / Avanti | ⌘[ / ⌘] |
-| Memoria principale | ⇧⌘H |
-| Vai alla cartella | ⇧⌘G |
-| Copia sul Mac / sul telefono | ⌥⌘S / ⌘U |
-| Elimina | ⌘⌫ |
-| Icone / Elenco | ⌘1 / ⌘2 |
-| File nascosti | ⇧⌘. |
-| Aggiorna | ⌘R |
-| Espelli | ⌘E |
+## User guide
 
-## Sviluppo
+The guide lives in `docs/` (a [Hugo](https://gohugo.io) site with the [Hextra](https://imfing.github.io/hextra/) theme,
+in English and Italian) and is published to GitHub Pages by `.github/workflows/docs.yaml` whenever `docs/` changes.
 
-Apri `FinderMTP.xcodeproj` con Xcode e premi ▶︎ (⌘R). Non ci sono dipendenze esterne:
-il protocollo MTP è implementato in Swift sopra il framework IOUSBHost di macOS.
+- Preview: `cd docs && hugo server`, then open <http://localhost:1313/FinderMTP/> (requires Hugo and Go).
+- Pages: `docs/content/docs/<page>.md` (English) and `<page>.it.md` (Italian).
+- To enable publishing on a fork: Settings › Pages › Source: **GitHub Actions**.
 
-- `FinderMTP/MTP` – protocollo PTP/MTP (`PTP.swift`, `MTPConnection.swift`), trasporto USB (`USBTransport.swift`),
-  rilevamento dei telefoni (`DeviceMonitor.swift`) e vista a percorsi del contenuto (`MTPFileSystem.swift`).
-- `FinderMTP/App` – avvio dell'app, menu, `BrowserModel` (stato della finestra).
-- `FinderMTP/Models` – elementi del telefono, trasferimenti.
-- `FinderMTP/Views` – interfaccia SwiftUI.
-- `scripts/genera-icona.swift` – disegna l'icona e genera tutte le dimensioni.
-
-I testi sono nel String Catalog `FinderMTP/Localizable.xcstrings` (lingua di partenza: italiano).
-
-## Distribuzione
+## Distribution
 
 ```
-./scripts/crea-distribuzione.sh      # dist/FinderMTP-<versione>.dmg e .pkg (app Universal)
-./scripts/pubblica.sh --prova        # mostra cosa verrebbe pubblicato
-./scripts/pubblica.sh                # release su GitHub e aggiornamento del cask nel tap Homebrew
+./scripts/crea-distribuzione.sh      # dist/FinderMTP-<version>.dmg and .pkg (Universal app)
+./scripts/pubblica.sh --prova        # dry run: shows what would be published
+./scripts/pubblica.sh                # GitHub release and cask update in the Homebrew tap
 ```
 
-La configurazione della pubblicazione è in `scripts/pubblica.conf`.
+Publishing is configured in `scripts/pubblica.conf`.
 
-## Limiti noti
+## Known limitations
 
-- La copia di un file **verso** il telefono avviene in un'unica operazione MTP: se la annulli,
-  si ferma alla fine del file (che poi viene eliminato), e nel frattempo non si può navigare.
-- I file aperti con doppio clic sono copie temporanee: le modifiche non vengono ricopiate sul telefono.
-- Non si possono spostare elementi tra cartelle del telefono (si può copiarli sul Mac e poi di nuovo sul telefono).
-- Solo telefoni e dispositivi MTP; le fotocamere in modalità PTP vengono riconosciute ma non sono state provate.
+- Copying a file **to** the phone is a single MTP operation: if you cancel it, it stops at the end
+  of the file (which is then deleted), and you can't browse in the meantime.
+- Files opened by double-clicking are temporary copies: changes are not copied back to the phone.
+- Items can't be moved between folders on the phone (copy them to the Mac and back instead).
+- Phones and MTP devices only; cameras in PTP mode are detected but have not been tested.
 
-## Licenza
+## License
 
-MIT – vedi [LICENSE](LICENSE).
+MIT – see [LICENSE](LICENSE).

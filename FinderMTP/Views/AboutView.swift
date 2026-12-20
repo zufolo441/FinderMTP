@@ -5,6 +5,11 @@ enum AppInfo {
     static let author = "Francesco Consumi"
     static let repositoryURL = URL(string: "https://github.com/zufolo441/FinderMTP")!
     static let licenseName = "MIT"
+    /// Guida utente online (sorgenti in docs/), nella lingua dell'interfaccia.
+    static var guideURL: URL {
+        let italian = Bundle.main.preferredLocalizations.first?.hasPrefix("it") ?? false
+        return URL(string: "https://zufolo441.github.io/FinderMTP/\(italian ? "it/" : "")docs/")!
+    }
     static var repositoryLabel: String {
         (repositoryURL.host() ?? "") + repositoryURL.path()
     }
@@ -63,6 +68,10 @@ struct AboutView: View {
                 GridRow {
                     Text("Sorgenti:").foregroundStyle(.secondary)
                     Link(AppInfo.repositoryLabel, destination: AppInfo.repositoryURL)
+                }
+                GridRow {
+                    Text("Guida:").foregroundStyle(.secondary)
+                    Link("Guida utente di Finder MTP", destination: AppInfo.guideURL)
                 }
             }
             .font(.callout)

@@ -1,0 +1,89 @@
+# Guida utente di Finder MTP (Hugo + Hextra).
+# Anteprima locale:  cd docs && hugo server   →  http://localhost:1313/FinderMTP/
+baseURL: https://zufolo441.github.io/FinderMTP/
+title: Finder MTP
+enableRobotsTXT: true
+disableKinds: [taxonomy, term]
+
+module:
+  imports:
+    - path: github.com/imfing/hextra
+
+defaultContentLanguage: en
+languages:
+  en:
+    label: English
+    weight: 1
+    title: Finder MTP – User Guide
+    menus:
+      main:
+        - name: Guide
+          pageRef: /docs
+          weight: 1
+        - name: Changelog
+          url: https://github.com/zufolo441/FinderMTP/blob/master/CHANGELOG.md
+          weight: 2
+        - name: Search
+          weight: 3
+          params:
+            type: search
+        - name: GitHub
+          weight: 4
+          url: https://github.com/zufolo441/FinderMTP
+          params:
+            icon: github
+  it:
+    label: Italiano
+    weight: 2
+    title: Finder MTP – Guida utente
+    menus:
+      main:
+        - name: Guida
+          pageRef: /docs
+          weight: 1
+        - name: Changelog
+          url: https://github.com/zufolo441/FinderMTP/blob/master/CHANGELOG.it.md
+          weight: 2
+        - name: Cerca
+          weight: 3
+          params:
+            type: search
+        - name: GitHub
+          weight: 4
+          url: https://github.com/zufolo441/FinderMTP
+          params:
+            icon: github
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+
+params:
+  description: Finder MTP – browse an Android phone from your Mac, the Finder way.
+  navbar:
+    displayTitle: true
+    displayLogo: true
+    logo:
+      path: images/icon.png
+      dark: images/icon.png
+      width: 28
+      height: 28
+  page:
+    width: normal
+  theme:
+    default: system
+    displayToggle: true
+  footer:
+    enable: true
+    displayCopyright: true
+    displayPoweredBy: true
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+  editURL:
+    enable: false

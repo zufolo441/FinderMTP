@@ -109,6 +109,9 @@ final class StatusBarController: NSObject, NSMenuDelegate {
         let rescan = NSMenuItem(title: String(localized: "Cerca di nuovo i telefoni"), action: #selector(rescanDevices), keyEquivalent: "")
         rescan.target = self
         menu.addItem(rescan)
+        let help = NSMenuItem(title: String(localized: "Guida di Finder MTP"), action: #selector(openGuide), keyEquivalent: "")
+        help.target = self
+        menu.addItem(help)
         menu.addItem(.separator())
         let quit = NSMenuItem(title: String(localized: "Esci da Finder MTP"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         quit.target = NSApp
@@ -181,6 +184,10 @@ final class StatusBarController: NSObject, NSMenuDelegate {
     @objc private func openNewWindow() {
         NSApp.activate()
         WindowOpener.shared.action?(id: "browser")
+    }
+
+    @objc private func openGuide() {
+        NSWorkspace.shared.open(AppInfo.guideURL)
     }
 
     @objc private func rescanDevices() {

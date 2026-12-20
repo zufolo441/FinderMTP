@@ -1,19 +1,27 @@
-# ChangeLog
+# Changelog
 
-### 0.20.2 (16/12/2026) - Icona nella barra di stato
-- Icona colorata nella barra di stato: grigia senza telefoni, verde con telefoni collegati,
-  gialla se un telefono richiede attenzione (bloccato, in uso da un'altra app, in apertura), rossa in caso di errore
-- Menu con l'elenco dei telefoni collegati e il loro stato: un clic apre il telefono
-  (nella finestra che lo mostra già, in una finestra libera o in una nuova)
-- L'app resta attiva nella barra di stato anche dopo aver chiuso tutte le finestre
-- Debug aggiornamento stato telefono dopo sblocco.
-- 
-### 0.10.1 (16/12/2026) - Versione iniziale
-- Browser in stile Finder per i telefoni Android collegati via USB (protocollo MTP)
-- Rilevamento automatico dei telefoni collegati e scollegati, espulsione dalla barra laterale
-- Memoria interna e scheda SD come posizioni; cartelle DCIM, Download, Pictures… tra i preferiti
-- Vista a elenco e a icone, ricerca, Anteprima rapida, pannello Informazioni con lo spazio libero
-- Copia dal telefono al Mac e dal Mac al telefono (anche cartelle e trascinamento), con avanzamento e annullamento
-- Nuova cartella, rinomina, eliminazione
-- Protocollo MTP scritto in Swift su IOUSBHost: nessuna dipendenza esterna
-- Interfaccia in italiano e inglese
+🇬🇧 English · [🇮🇹 Italiano](CHANGELOG.it.md)
+
+### 0.21.3 (2026-12-20) - User guide
+- New user guide, in English and Italian, published at <https://zufolo441.github.io/FinderMTP/>
+  (Hugo + Hextra site in `docs/`, published to GitHub Pages by a GitHub Action)
+- The guide opens in the interface language from Help › Finder MTP Help (⌘?), the menu bar icon's menu and a link in the About window
+- The README now describes the project; usage instructions moved to the guide
+
+### 0.20.2 (2026-12-16) - Menu bar icon
+- Colored menu bar icon: gray with no phones, green with phones connected,
+  yellow when a phone needs attention (locked, in use by another app, opening), red on errors
+- Menu listing the connected phones and their status: a click opens the phone
+  (in the window already showing it, in a free window or in a new one)
+- The app stays active in the menu bar even after closing all windows
+- Fixed the phone status not updating after unlocking
+
+### 0.10.1 (2026-12-16) - Initial release
+- Finder-style browser for Android phones connected via USB (MTP protocol)
+- Automatic detection of connected and disconnected phones, eject from the sidebar
+- Internal storage and SD card as locations; DCIM, Download, Pictures… folders among the favorites
+- List and icon views, search, Quick Look, Info panel with free space
+- Copy from phone to Mac and from Mac to phone (folders and drag and drop too), with progress and cancellation
+- New folder, rename, delete
+- MTP protocol written in Swift on IOUSBHost: no external dependencies
+- Italian and English interface
