@@ -2,6 +2,10 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.22.4 (20/12/2026) - Supporto per macOS 14 Sonoma
+- Ora funziona su macOS 14 Sonoma o successivo (prima richiedeva macOS 15 Sequoia)
+- Prima di macOS 14.4 lo stato dei dispositivi nel menu dell'icona nella barra dei menu è mostrato accanto al nome (lì le voci di menu non hanno il sottotitolo)
+
 ### 0.21.3 (20/12/2026) - Guida utente
 - Nuova guida utente, in italiano e inglese, pubblicata su <https://zufolo441.github.io/FinderMTP/it/>
   (sito Hugo + Hextra in `docs/`, pubblicato su GitHub Pages da una GitHub Action)

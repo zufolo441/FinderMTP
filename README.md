@@ -19,7 +19,7 @@ Or download the DMG or PKG from the [releases](https://github.com/zufolo441/Find
 The app is not signed with a Developer ID: if macOS blocks it on first launch, go to
 **System Settings › Privacy & Security** and click **Open Anyway**.
 
-Requirements: macOS 15 or later, Mac with Apple Silicon or Intel.
+Requirements: macOS 14 Sonoma or later, Mac with Apple Silicon or Intel.
 
 ## Highlights
 

@@ -96,7 +96,12 @@ final class StatusBarController: NSObject, NSMenuDelegate {
             entry.target = self
             entry.representedObject = device.id
             entry.image = Self.dot(for: status)
-            entry.subtitle = Self.describe(status)
+            if #available(macOS 14.4, *) {
+                entry.subtitle = Self.describe(status)
+            } else {
+                // Prima di macOS 14.4 le voci di menu non hanno il sottotitolo: lo stato va nel titolo.
+                entry.title = "\(name(of: device)) – \(Self.describe(status))"
+            }
             entry.toolTip = String(localized: "Apri “\(device.displayName)” in Finder MTP")
             if status == .open { entry.state = .on }
             menu.addItem(entry)

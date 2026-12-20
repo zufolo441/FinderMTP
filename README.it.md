@@ -19,7 +19,7 @@ Oppure scarica il DMG o il PKG dalle [release](https://github.com/zufolo441/Find
 L'app non è firmata con un Developer ID: se al primo avvio macOS la blocca, vai in
 **Impostazioni di Sistema › Privacy e sicurezza** e premi **Apri comunque**.
 
-Requisiti: macOS 15 o successivo, Mac con Apple Silicon o Intel.
+Requisiti: macOS 14 Sonoma o successivo, Mac con Apple Silicon o Intel.
 
 ## In evidenza
 

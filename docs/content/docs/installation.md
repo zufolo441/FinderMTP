@@ -3,7 +3,7 @@ title: Installation
 weight: 1
 ---
 
-Finder MTP requires **macOS 15 Sequoia** or later, on Apple Silicon or Intel Macs. Nothing needs to be installed
+Finder MTP requires **macOS 14 Sonoma** or later, on Apple Silicon or Intel Macs. Nothing needs to be installed
 on the phone, and no drivers on the Mac.
 
 ## With Homebrew
