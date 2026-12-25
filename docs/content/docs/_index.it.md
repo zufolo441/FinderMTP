@@ -7,6 +7,8 @@ weight: 1
 I telefoni Android condividono i loro file con i computer tramite **MTP** (Media Transfer Protocol). macOS non lo
 supporta nel Finder: Finder MTP colma la lacuna, con una finestra che funziona come quella del Finder.
 
+Questa guida si riferisce alla versione **{{< app-version >}}**.
+
 {{< cards >}}
   {{< card link="installation" title="Installazione" icon="download" >}}
   {{< card link="connecting" title="Collegare il telefono" icon="device-mobile" >}}

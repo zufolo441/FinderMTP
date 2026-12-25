@@ -7,6 +7,8 @@ weight: 1
 Android phones share their files with computers through **MTP** (Media Transfer Protocol). macOS doesn't
 support it in the Finder: Finder MTP fills the gap, with a window that works like the Finder's.
 
+This guide covers version **{{< app-version >}}**.
+
 {{< cards >}}
   {{< card link="installation" title="Installation" icon="download" >}}
   {{< card link="connecting" title="Connecting the phone" icon="device-mobile" >}}
