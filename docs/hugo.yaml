@@ -63,7 +63,7 @@ markup:
 
 params:
   # Versione dell'app descritta dalla guida: aggiornala insieme a MARKETING_VERSION.
-  appVersion: "0.22.4"
+  appVersion: "0.23.5"
   description: Finder MTP – browse an Android phone from your Mac, the Finder way.
   navbar:
     displayTitle: true

@@ -2,6 +2,9 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.23.5 (26/12/2026) - Comprami un caffè
+- Nuova voce "Comprami un caffè" nel menu Aiuto, per sostenere lo sviluppo
+
 ### 0.22.4 (20/12/2026) - Supporto per macOS 14 Sonoma
 - Ora funziona su macOS 14 Sonoma o successivo (prima richiedeva macOS 15 Sequoia)
 - Prima di macOS 14.4 lo stato dei dispositivi nel menu dell'icona nella barra dei menu è mostrato accanto al nome (lì le voci di menu non hanno il sottotitolo)

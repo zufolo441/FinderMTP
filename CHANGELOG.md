@@ -2,6 +2,9 @@
 
 🇬🇧 English · [🇮🇹 Italiano](CHANGELOG.it.md)
 
+### 0.23.5 (2026-12-26) - Buy Me a Coffee
+- New "Buy Me a Coffee" item in the Help menu, to support development
+
 ### 0.22.4 (2026-12-20) - macOS 14 Sonoma support
 - Now runs on macOS 14 Sonoma or later (it required macOS 15 Sequoia)
 - Before macOS 14.4, the device status in the menu bar icon's menu is shown next to the name (menu items have no subtitle there)

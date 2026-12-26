@@ -6,6 +6,9 @@ enum AppInfo {
     static let repositoryURL = URL(string: "https://github.com/zufolo441/FinderMTP")!
     static let licenseName = "MIT"
     /// Guida utente online (sorgenti in docs/), nella lingua dell'interfaccia.
+    /// Pagina "Buy Me a Coffee" dell'autore.
+    static let coffeeURL = URL(string: "https://buymeacoffee.com/zufolo441")!
+
     static var guideURL: URL {
         let italian = Bundle.main.preferredLocalizations.first?.hasPrefix("it") ?? false
         return URL(string: "https://zufolo441.github.io/FinderMTP/\(italian ? "it/" : "")docs/")!
