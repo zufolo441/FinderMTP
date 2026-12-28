@@ -81,7 +81,6 @@ final class BrowserModel: ObservableObject {
     @Published var errorAlert: ErrorAlert?
     @Published var deleteCandidates: [RemoteItem] = []
     @Published var uploadConflict: UploadConflict?
-    @Published var quickLookURL: URL?
     @Published private(set) var transfers: [Transfer] = []
 
     // MARK: - Stato interno
@@ -508,9 +507,11 @@ final class BrowserModel: ObservableObject {
         }
     }
 
+    /// Spazio: apre o chiude l'anteprima rapida; nel pannello si passa agli altri file della cartella con le frecce.
     func quickLookSelection() {
-        if quickLookURL != nil {
-            quickLookURL = nil
+        let quickLook = QuickLookController.shared
+        if quickLook.isVisible {
+            quickLook.close()
             return
         }
         guard let item = selectedItems.first else { return }
@@ -518,12 +519,11 @@ final class BrowserModel: ObservableObject {
             showInspector = true
             return
         }
-        withLocalCopy(of: item) { [weak self] url in
-            self?.quickLookURL = url
-        }
+        let files = displayedItems.filter { !$0.isDirectory && !$0.isStorage }
+        quickLook.show(files, startingAt: item, for: self)
     }
 
-    private func withLocalCopy(of item: RemoteItem, then action: @escaping @MainActor (URL) -> Void) {
+    func withLocalCopy(of item: RemoteItem, then action: @escaping @MainActor (URL) -> Void) {
         let cacheKey = "\(device?.persistentKey ?? ""):\(item.path)"
         if let cached = previewCache[cacheKey], cached.modified == item.modified,
            FileManager.default.fileExists(atPath: cached.url.path) {

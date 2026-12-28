@@ -1,4 +1,5 @@
 import AppKit
+import Quartz
 import SwiftUI
 import Combine
 
@@ -210,6 +211,20 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationShouldTerminateAfterLastWindowClosed(_ sender: NSApplication) -> Bool {
         false
+    }
+
+    // MARK: - Pannello Quick Look (il delegato dell'app fa parte della catena dei responder)
+
+    override func acceptsPreviewPanelControl(_ panel: QLPreviewPanel!) -> Bool {
+        MainActor.assumeIsolated { QuickLookController.shared.isActive }
+    }
+
+    override func beginPreviewPanelControl(_ panel: QLPreviewPanel!) {
+        MainActor.assumeIsolated { QuickLookController.shared.begin(panel) }
+    }
+
+    override func endPreviewPanelControl(_ panel: QLPreviewPanel!) {
+        MainActor.assumeIsolated { QuickLookController.shared.end(panel) }
     }
 }
 

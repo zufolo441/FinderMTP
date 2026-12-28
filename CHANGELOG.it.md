@@ -2,8 +2,8 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
-### 0.23.5 (26/12/2026) - Comprami un caffè
-- Nuova voce "Comprami un caffè" nel menu Aiuto, per sostenere lo sviluppo
+### 0.23.5 (26/12/2026) - Offrimi un caffè
+- Nuova voce "Offrimi un caffè" nel menu Aiuto, per sostenere lo sviluppo
 
 ### 0.22.4 (20/12/2026) - Supporto per macOS 14 Sonoma
 - Ora funziona su macOS 14 Sonoma o successivo (prima richiedeva macOS 15 Sequoia)

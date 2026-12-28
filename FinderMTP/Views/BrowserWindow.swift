@@ -39,7 +39,6 @@ struct BrowserWindow: View {
             SheetContent(sheet: sheet)
                 .environmentObject(model)
         }
-        .quickLookPreview($model.quickLookURL)
         .modifier(BrowserAlerts(model: model))
         .background(WindowReader { model.window = $0 })
         .onAppear {
