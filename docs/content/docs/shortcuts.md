@@ -13,6 +13,7 @@ weight: 7
 | Main storage | ⇧⌘H |
 | Go to folder | ⇧⌘G |
 | Quick Look | Space or ⌘Y |
+| Previous / next file in Quick Look | ← → or ↑ ↓ |
 | Get Info | ⌘I |
 | Copy to Mac | ⌥⌘S |
 | Copy to phone | ⌘U |

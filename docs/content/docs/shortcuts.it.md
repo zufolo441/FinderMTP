@@ -13,6 +13,7 @@ weight: 7
 | Memoria principale | ⇧⌘H |
 | Vai alla cartella | ⇧⌘G |
 | Anteprima rapida | Spazio o ⌘Y |
+| File precedente / successivo nell'anteprima | ← → o ↑ ↓ |
 | Ottieni informazioni | ⌘I |
 | Copia sul Mac | ⌥⌘S |
 | Copia sul telefono | ⌘U |

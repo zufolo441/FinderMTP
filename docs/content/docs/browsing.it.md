@@ -22,7 +22,10 @@ weight: 3
 
 - **Doppio clic** su un file: lo apre con l'app predefinita del Mac. È una copia temporanea:
   le modifiche **non** vengono ricopiate sul telefono.
-- **Spazio** (o ⌘Y): Anteprima rapida.
+- **Spazio** (o ⌘Y): Anteprima rapida. Dalla versione 0.24.6, nel pannello dell'anteprima passi al file precedente
+  o successivo della cartella con le **frecce** (← → o ↑ ↓), e la selezione nell'elenco segue il file mostrato.
+  Ogni file viene copiato dal telefono quando lo apri (più il successivo, in anticipo): se non è ancora arrivato,
+  per un attimo vedi solo il nome. **Spazio** o **Esc** chiudono l'anteprima.
 - **Ottieni informazioni** (⌘I): date, dimensione e spazio libero nella memoria.
 
 ## Organizzare

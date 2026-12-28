@@ -2,6 +2,12 @@
 
 🇬🇧 English · [🇮🇹 Italiano](CHANGELOG.it.md)
 
+### 0.24.6 (2026-12-28) - Browse photos in Quick Look
+- In Quick Look (Space) the arrow keys move to the previous or next file of the folder, as in the Finder;
+  the selection in the list follows the file shown, and each file is copied from the phone only when needed
+  (plus the next one in advance, so browsing doesn't wait)
+- Space closes the preview again
+
 ### 0.23.5 (2026-12-26) - Buy Me a Coffee
 - New "Buy Me a Coffee" item in the Help menu, to support development
 

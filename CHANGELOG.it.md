@@ -2,6 +2,12 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.24.6 (28/12/2026) - Scorrere le foto nell'anteprima
+- Nell'anteprima rapida (Spazio) le frecce passano al file precedente o successivo della cartella, come nel Finder;
+  la selezione nell'elenco segue il file mostrato, e ogni file viene copiato dal telefono solo quando serve
+  (più il successivo in anticipo, così lo scorrimento non aspetta)
+- Spazio chiude di nuovo l'anteprima
+
 ### 0.23.5 (26/12/2026) - Offrimi un caffè
 - Nuova voce "Offrimi un caffè" nel menu Aiuto, per sostenere lo sviluppo
 
